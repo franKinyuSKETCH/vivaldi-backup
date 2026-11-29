@@ -1,0 +1,10 @@
+# Backups contain personal data (bookmarks, tabs, extension data) — never commit them
+vivaldi_backup_*.zip
+*.zip
+
+# Folders created by restores
+local_extensions_*/
+extensoes_locais_*/
+
+__pycache__/
+*.pyc
