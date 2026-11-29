@@ -27,6 +27,13 @@ guides you through putting extensions back properly.
 | Unpacked ("load unpacked") extensions, including their source folder | |
 | *Optional:* `Local Storage` (older extensions' settings, but also website data/logins; off by default) | |
 
+## Tested
+
+- Backup on Windows 11, restore into a fresh Vivaldi install in Windows Sandbox
+  (settings, theme, sessions, Sync-reinstalled extensions plus their data, and an unpacked extension).
+- Linux and macOS: the code paths exist, but they haven't been tested on real
+  machines yet. Feedback and issues are welcome!
+
 ## Requirements
 
 - Python 3.8+ (standard library only, no `pip install` needed)
